@@ -42,3 +42,6 @@ powerbi/*.pbix
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
+.env*
